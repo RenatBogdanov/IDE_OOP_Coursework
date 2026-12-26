@@ -1,0 +1,27 @@
+name: C++ Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Compile coursework
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Wpedantic \
+            src/main.cpp src/ide.cpp src/ide_circular_linked_list.cpp \
+            -o ide-coursework
+
+      - name: Run demonstration
+        run: ./ide-coursework
