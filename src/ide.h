@@ -101,5 +101,8 @@ namespace ide_class {
 
 
     
+
+    // Stream output for IDE objects (used by the linked-list demo).
+    std::ostream& operator<<(std::ostream& out, const IDE& ide);
 }
 #endif
