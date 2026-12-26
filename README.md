@@ -1,5 +1,7 @@
 # IDE OOP Coursework
 
+[![C++ Build](https://github.com/RenatBogdanov/IDE_OOP_Coursework/actions/workflows/cpp-build.yml/badge.svg?branch=main)](https://github.com/RenatBogdanov/IDE_OOP_Coursework/actions/workflows/cpp-build.yml)
+
 Учебный проект на C++, демонстрирующий основы объектно-ориентированного программирования и работу с кольцевым связным списком.
 
 ## Что реализовано
